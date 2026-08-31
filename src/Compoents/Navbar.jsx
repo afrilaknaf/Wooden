@@ -35,7 +35,7 @@ export default function Navbar() {
           <div className="flex px-[20px] justify-between">
             <div className="flex justify-center items-center gap-[10px]">
               <img src={brand} className="w-13" alt="brand images" />
-              <h1>Furn Hub</h1>
+              <h1 id="nav-brand" className="text-2xl md:text-3xl">Sanjai WoodCraft</h1>
             </div>
             <button onClick={() => { setShowNav(false) }} className="m-[20px]"><i class="ri-close-line"></i></button>
           </div>

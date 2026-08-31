@@ -15,7 +15,7 @@ export default function Index() {
                     </div>
                 </div>
 
-                <div className="relative top-[200px] md:top-[300px]  p-5 md:px-[100px]">
+                <div className="relative top-[150px] md:top-[300px]  p-5 md:px-[100px]">
                     <h1 id="nav-brand" className="text-4xl my-3 lg:text-5xl">New Collections</h1>
                     <h1 id="big" className="text-4xl mb-3 md:text-6xl font-extrabold">Beautifully Crafted <br /> Modern Furniture</h1>
                     <h1 className="text-lg w-auto lg:w-[500px] md:text-xl">Bringing together nature and craftsmanship to create furniture that doesn’t simply fill a space, but gives it a soul.</h1>
