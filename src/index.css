@@ -6,3 +6,16 @@
     font-weight: <weight>;
     font-style: normal;
 }
+
+#nav-brand{
+     font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+#big{
+     font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
