@@ -14,7 +14,7 @@ export default function Navbar() {
         <div className="flex bg-[#EFEBE2] justify-between items-center w-full h-[50px] p-[30px] absolute top-0">
           <div className="flex justify-center items-center gap-[10px]">
             <img src={brand} className="w-13" alt="brand images" />
-            <h1 id="nav-brand" className="text-3xl">Sanjai WoodCraft</h1>
+            <h1 id="nav-brand" className="text-2xl md:text-3xl">Sanjai WoodCraft</h1>
           </div>
           <ul className=" gap-[70px]  hidden lg:flex ">
             {navbar_content.map((item)=>(
