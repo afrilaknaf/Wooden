@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 * {
+  /* overflow-x: hidden; */
     font-family: "Manrope", sans-serif;
     font-optical-sizing: auto;
     font-weight: <weight>;
